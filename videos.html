@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dídac · Vídeos</title>
+  <meta name="description" content="Web de Dídac: música, noticias, fotos y vídeos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-news" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></symbol>
+</defs></svg>
+  <header class="hero"><a href="index.html"><h1>DÍDAC</h1></a></header>
+  <nav class="nav" aria-label="Principal">
+    <a href="index.html">Home</a>
+    <a href="biografia.html">Biografía</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="musica.html">Música</a>
+    <a href="fotos.html">Fotos</a>
+    <a href="videos.html" aria-current="page">Vídeos</a>
+  </nav>
+  <main>
+  <div class="grid">
+    <div class="tile ph" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div>
+    <div class="tile ph" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div>
+    <div class="tile ph" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div>
+    <!-- Para un vídeo de YouTube, sustituye un tile.ph por: <a class="tile" href="https://youtu.be/ID"> con su título -->
+  </div>
+  </main>
+  <section class="band" aria-labelledby="sub-t">
+    <h2 id="sub-t">Recibe noticias en tu correo</h2>
+    <p>Suscríbete para recibir novedades, vídeos y más.</p>
+    <!-- Cambia action por la dirección de tu servicio de boletines (Mailchimp, Brevo, Buttondown…). -->
+    <form action="https://TU-SERVICIO/suscribir" method="post">
+      <label for="email" hidden>Correo electrónico</label>
+      <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+  </section>
+  <footer>© Dídac</footer>
+</body>
+</html>
